@@ -1,6 +1,6 @@
 # Anatopix
 
-Anatopix is a computer vision project for histology image analysis using deep learning.
+Anatopix is a computer vision project for histology image analysis using deep learning. It is a collection of models used to detect inflammation in the digestive tube. 
 
 ## Presentation
 
