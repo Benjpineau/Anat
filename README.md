@@ -8,6 +8,6 @@ Anatopix is a computer vision project for histology image analysis using deep le
 
 ## Video demo
 
-<video src="https://raw.githubusercontent.com/Benjpineau/Anat/main/pres_video.webm" controls></video>
+![Anatopix video demo](./pres_video.gif)
 
 [Open the video directly (WebM)](./pres_video.webm)
